@@ -3,7 +3,7 @@ Portals provide a first-class way to render children into a DOM node that exists
 * https://reactjs.org/docs/portals.html
 * [Next.js](https://nextjs.org) compatible
 
-### Usage
+## Usage
 
 ```JSX
 const showContent = React.useState(false);
@@ -15,7 +15,7 @@ const showContent = React.useState(false);
 </Portal>
 ```
 
-### API
+## API
 
 | Prop      | PropType | Description
 |-----------|----------|-------------------------------------------------|
