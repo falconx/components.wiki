@@ -1,6 +1,6 @@
 By default, an HTML `button` has an implicit `type` of `submit`. Here we override that default to be `button`, since this is more common and often otherwise forgotten.
 
-### Usage
+## Usage
 
 ```JSX
 <Button onClick={Function.prototype}>Call to action!</Button>
