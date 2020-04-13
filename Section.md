@@ -1,0 +1,1 @@
+Increments the heading level context value — see `Heading` component.
