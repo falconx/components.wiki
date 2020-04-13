@@ -4,9 +4,9 @@ There's no such thing as a one-size-fits-all component library and you'll notice
 
 `Components` is intended to act as a framework which you can copy and modify to meet the requirements of your project.
 
-* Minimal CSS
-* SSR compatible (server-side rendering)
-* Accessible
+* CSS is minimal — it's your job to personalise components
+* SSR (server-side rendering) compatible
+* Accessible — like actually accessible, unlike most libraries which claim this
 
 ## Common Dependencies
 
