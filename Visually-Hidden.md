@@ -2,7 +2,7 @@ An accessibility helper for visually hiding content by ensuring it is still avai
 
 * https://alistapart.com/article/now-you-see-me
 
-### Usage
+## Usage
 
 ```JSX
 <fieldset>
