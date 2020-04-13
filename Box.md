@@ -6,7 +6,7 @@ Consequently, code readability should be improved since a developer isn't requir
 
 * Heavily influenced by [react-styled-box](https://github.com/Monar/react-styled-box)
 
-### Usage
+## Usage
 
 ```JSX
 <Box
