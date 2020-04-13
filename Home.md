@@ -1,1 +1,22 @@
-Welcome to the components wiki!
+## Motivation
+
+There's no such thing as a one-size-fits-all component library and you'll notice `Components` isn't a package you can depend on.
+
+`Components` is intended to act as a framework which you can use and modify to meet the requirements of your project.
+
+* Minimal CSS
+* SSR compatible (server-side rendering)
+* Accessible
+
+## Common Dependencies
+
+* [react](https://reactjs.org)
+* [styled-components](https://www.styled-components.com)
+* [lodash](https://lodash.com)
+
+## Useful Accessibility Resources
+
+* https://www.w3.org/TR/wai-aria-1.1
+* https://www.w3.org/TR/2019/NOTE-wai-aria-practices-1.1-20190814/examples
+* https://www.w3.org/TR/2019/NOTE-wai-aria-practices-1.1-20190814/examples/landmarks
+* https://inclusive-components.design
