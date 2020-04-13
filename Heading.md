@@ -1,6 +1,6 @@
 * [Managing Heading Levels In Design Systems](https://medium.com/@Heydon/managing-heading-levels-in-design-systems-18be9a746fa3)
 
-### Usage
+## Usage
 
 ```JSX
 <H>Level 2</H>
