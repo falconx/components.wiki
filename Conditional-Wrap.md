@@ -1,6 +1,6 @@
 `ConditionalWrap` is an abstraction which makes it simple to conditionally wrap content, whilst avoiding a duplicated definition of the content.
 
-### Usage
+## Usage
 
 In this scenario the content would be wrapped inside a modal, but only for mobile devices.
 
