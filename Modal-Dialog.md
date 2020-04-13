@@ -2,7 +2,7 @@ A dialog is a type of modal window that appears in front of app content to provi
 
 Dialogs are purposefully interruptive, so they should be used sparingly.
 
-### Usage
+## Usage
 
 ```JSX
 const App = () => {
@@ -31,7 +31,7 @@ const App = () => {
 }
 ```
 
-### API
+## API
 
 | Prop      | PropType         | Description
 |-----------|------------------|--------------------------------------------------------------------|
@@ -41,18 +41,18 @@ const App = () => {
 | actions   | [Action]!        | Collection of actions to render. Must contain one "confirm" action |
 | show      | Bool             | Determines if the modal is visible                                 |
 
-#### Action API
+### Action API
 
 | Prop      | PropType | Description
 |-----------|----------|----------------------------------------------------------------------------|
 | fragment  | Element! | The button element to render                                               |
 | autoFocus | Bool     | Auto focuses the action upon opening the modal. See "Managing Focus" below |
 
-### Accessibility
+## Accessibility
 
 ARIA 1.1 introduces `aria-modal="true"` — once this is well supported, we should drop the custom inert handling.
 
-#### Managing focus
+### Managing focus
 
 Most of the focus management happens automagically however, you should be familiar with the following:
 
@@ -61,13 +61,13 @@ Most of the focus management happens automagically however, you should be famili
 
 Extracted from https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Roles/dialog_role#Focus_management
 
-#### Further Reading
+### Further Reading
 
 * https://www.w3.org/TR/wai-aria-1.1/#aria-modal
 * https://www.w3.org/TR/2019/NOTE-wai-aria-practices-1.1-20190814/examples/dialog-modal/dialog.html
 * https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Roles/dialog_role
 
-### Dependencies
+## Dependencies
 
 * [inert](https://github.com/WICG/inert) — Similar to setting `aria-hidden="true"` but takes care of disabling each element from both mouse and keyboard interactions.
 * [body-scroll-lock](https://github.com/willmcpo/body-scroll-lock)
