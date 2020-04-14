@@ -26,6 +26,7 @@ http://flexboxgrid.com
 https://ant.design/components/grid
 
 * Bundle size is notably large
+* `Row` and `Col` from the following example don't support [as](https://styled-components.com/docs/api#as-polymorphic-prop)
 
 ```js
 import { createGlobalStyle } from 'styled-components';
