@@ -4,6 +4,8 @@ I believe we should be striving to move away from responsive behaviour being dep
 
 ## Suggestions
 
+The following are hand-picked and come equipped with all the features you'd expect from a good grid library.
+
 ### react-grid-system
 
 https://github.com/sealninja/react-grid-system
@@ -11,12 +13,14 @@ https://github.com/sealninja/react-grid-system
 * Configurable breakpoints, defaulting to [Bootstrap 4 breakpoints](https://getbootstrap.com/docs/4.1/layout/grid/#grid-options)
 * `Visible` and `Hidden` [utility components](https://github.com/sealninja/react-grid-system#responsive-utilities)
 * Add [ScreenClassProvider](https://github.com/sealninja/react-grid-system#screenclass-context-api) for a significant performance increase
-* [Supports SSR](https://github.com/sealninja/react-grid-system#example-application-with-ssr)
 
 ### flexboxgrid
 
 http://flexboxgrid.com
 
 * Plain HTML & CSS, not React components
-* Supports offsets, reordering, alignment, and distribution
 * [How to set gutter, margin and breakpoins to my needs?](https://github.com/kristoferjoseph/flexboxgrid/issues/241)
+
+### ant.design/grid
+
+https://ant.design/components/grid
