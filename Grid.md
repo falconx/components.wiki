@@ -25,6 +25,8 @@ http://flexboxgrid.com
 
 https://ant.design/components/grid
 
+* Bundle size is notably large
+
 ```js
 import { createGlobalStyle } from 'styled-components';
 
