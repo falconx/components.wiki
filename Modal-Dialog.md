@@ -34,12 +34,12 @@ const App = () => {
 ## API
 
 | Prop      | PropType         | Description
-|-----------|------------------|--------------------------------------------------------------------|
-| id        | String!          | GUID, not randomly generated to ensure it matches SSR              |
-| title     | String\|Element! | Modal title                                                        |
-| onClose   | Fn!              | Confirm and cancel callback                                        |
-| actions   | [Action]!        | Collection of actions to render. Must contain one "confirm" action |
-| show      | Bool             | Determines if the modal is visible                                 |
+|-----------|------------------|-------------------------------------------------------|
+| id        | String!          | GUID, not randomly generated to ensure it matches SSR |
+| title     | String\|Element! | Modal title                                           |
+| onClose   | Fn!              | Confirm and cancel callback                           |
+| actions   | [Action]!        | Collection of actions to render                       |
+| show      | Bool             | Determines if the modal is visible                    |
 
 ### Action API
 
