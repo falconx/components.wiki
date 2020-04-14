@@ -1,35 +1,22 @@
-This component will likely be switched out for a React wrapper around [flexboxgrid](http://flexboxgrid.com) in the near future due to the size of the antd dependency.
-
-I believe we should actually be striving to move away from responsive behaviour being dependent on media query breakpoints — like those offered by grid libraries — where possible. However, grid libraries are arguably easier for most developers to understand than working directly with CSS flex and grid.
+I believe we should be striving to move away from responsive behaviour being dependent on media query breakpoints — like those offered by grid libraries — where possible. However, grid libraries are arguably easier for most developers to understand compared to working directly with CSS flex and grid.
 
 * https://css-tricks.com/thinking-in-behaviors-not-screen-sizes
 
-***
+## Suggestions
 
-Acts as a proxy for [Ant Design Grid](https://ant.design/components/grid).
+### react-grid-system
 
-## Dependencies
+https://github.com/sealninja/react-grid-system
 
-* [antd/grid](https://ant.design/components/grid)
+* Configurable breakpoints, defaulting to [Bootstrap 4 breakpoints](https://getbootstrap.com/docs/4.1/layout/grid/#grid-options)
+* `Visible` and `Hidden` [utility components](https://github.com/sealninja/react-grid-system#responsive-utilities)
+* Add [ScreenClassProvider](https://github.com/sealninja/react-grid-system#screenclass-context-api) for a significant performance increase
+* [Supports SSR](https://github.com/sealninja/react-grid-system#example-application-with-ssr)
 
-## Limitations
+### flexboxgrid
 
-* The breakpoints of responsive grid follow [BootStrap 4 media queries rules](https://getbootstrap.com/docs/4.0/layout/overview/#responsive-breakpoints)
+http://flexboxgrid.com
 
-## Usage
-
-```JSX
-<Row gutter={20}>
-  <Col xs={24} md={12} lg={8}>
-    Column A
-  </Col>
-  <Col xs={24} md={12} lg={8}>
-    Column B
-  </Col>
-  <Col xs={24} md={12} lg={8}>
-    Column C
-  </Col>
-</Row>
-```
-
-Ensure you render the exported `<GridStyles />` into your application.
+* Plain HTML & CSS, not React components
+* Supports offsets, reordering, alignment, and distribution
+* [How to set gutter, margin and breakpoins to my needs?](https://github.com/kristoferjoseph/flexboxgrid/issues/241)
