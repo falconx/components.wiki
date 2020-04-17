@@ -11,7 +11,7 @@ Built with [styled-system](https://styled-system.com) based on https://styled-sy
 >Content here!</Box>
 ```
 
-### API
+## API
 
 Implements:
 
