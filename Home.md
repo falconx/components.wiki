@@ -22,3 +22,7 @@ Any additional dependencies are listed for specific components.
 * https://www.w3.org/TR/2019/NOTE-wai-aria-practices-1.1-20190814/examples
 * https://www.w3.org/TR/2019/NOTE-wai-aria-practices-1.1-20190814/examples/landmarks
 * https://inclusive-components.design
+
+## Theme Specification
+
+Some components, for example `Box` and `Spacer`, depend on [styled system](https://styled-system.com) — in order to override the default styles and scales that these implement, you'll want to familiarise yourself with their [Theme Specification](https://styled-system.com/theme-specification).
