@@ -6,8 +6,14 @@
 <Spacer size={3} />
 ```
 
+```JSX
+<Spacer size={[1, 3]} />
+```
+
 ## API
 
-| Prop | PropType | Description
-|------|----------|--------------------------------------|
-| size | Number!  | The amount of spacing units to apply |
+Implements [styled system](https://styled-system.com)
+
+| Prop | PropType                       | Description
+|------|--------------------------------|--------------------------------------|
+| size | Number\|String\|Array\|Object! | The amount of spacing units to apply |
