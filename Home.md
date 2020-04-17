@@ -14,6 +14,8 @@ There's no such thing as a one-size-fits-all component library and you'll notice
 * [styled-components](https://www.styled-components.com)
 * [styled-system](https://styled-system.com)
 
+Any additional dependencies are listed for specific components.
+
 ## Useful Accessibility Resources
 
 * https://www.w3.org/TR/wai-aria-1.1
