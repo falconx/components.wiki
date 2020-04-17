@@ -12,6 +12,7 @@ There's no such thing as a one-size-fits-all component library and you'll notice
 
 * [react](https://reactjs.org)
 * [styled-components](https://www.styled-components.com)
+* [styled-system](https://styled-system.com)
 * [lodash](https://lodash.com)
 
 ## Useful Accessibility Resources
