@@ -5,7 +5,7 @@
   fontSize={[14, 16]}
   fontWeight="bold"
 >
-  <h2>Text here</h2>
+  <h2>Responsive text here</h2>
 </Text>
 ```
 
