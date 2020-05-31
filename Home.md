@@ -11,7 +11,7 @@ There's no such thing as a one-size-fits-all component library and you'll notice
 ## Common Dependencies
 
 * [react](https://reactjs.org)
-* [styled-components](https://www.styled-components.com)
+* [emotion](https://emotion.sh)
 * [styled-system](https://styled-system.com)
 
 Any additional dependencies are listed for specific components.
