@@ -3,6 +3,9 @@
 ## Usage
 
 ```JSX
+import H from './Heading';
+import Section from './Section';
+
 <H>Level 2</H>
 <H>Sibling Level 2</H>
 <Section>
