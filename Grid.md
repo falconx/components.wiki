@@ -6,6 +6,8 @@ I believe we should be striving to move away from responsive behaviour being dep
 
 The following are hand-picked and come equipped with all the features you'd expect from a good grid library.
 
+Bare in mind that some of these libraries may not be appropriate to use with the approach to [Conditional Viewport Rendering](https://github.com/falconx/components/wiki/Conditional-Viewport-Rendering) due to a lack of configurable breakpoints.
+
 ### react-grid-system
 
 https://github.com/sealninja/react-grid-system
