@@ -1,5 +1,3 @@
-I believe we should be striving to move away from responsive behaviour being dependent on media query breakpoints — like those offered by grid libraries — where possible. However, grid libraries are arguably easier for most developers to understand compared to working directly with CSS flex and grid.
-
 * https://css-tricks.com/thinking-in-behaviors-not-screen-sizes
 
 ## Suggestions
