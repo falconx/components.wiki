@@ -1,12 +1,12 @@
 ## Motivation
 
-There's no such thing as a one-size-fits-all component library and you'll notice `Components` isn't a package you can depend on.
+There's no one-size-fits-all component library and you'll notice `falconx/components` isn't a package you can depend on.
 
-`Components` is intended to act as a framework which you can copy and modify to meet the requirements of your project.
+`falconx/components` is intended to act as a framework which you can copy and modify to meet the requirements of your project.
 
 * CSS is minimal — it's your job to personalise components
 * SSR (server-side rendering) compatible
-* Accessible — like actually accessible, unlike most libraries which claim this
+* Accessible
 
 ## Common Dependencies
 
